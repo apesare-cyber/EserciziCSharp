@@ -1,4 +1,6 @@
-﻿Console.WriteLine("Inserisci una temperatura in gradi Celsius:");
+﻿/*Chiedi una temperatura in gradi Celsius all’utente e stampa la corrispondente temperatura in gradi Fahrenheit.*/
+
+Console.WriteLine("Inserisci una temperatura in gradi Celsius:");
 double celsius = double.Parse(Console.ReadLine());
 
 double fahrenheit = (celsius * 9 / 5) + 32;
